@@ -1,0 +1,10 @@
+Pregunta 5:
+[Algoritmo para compartir información confiable en internet]
+Paso 1: Encontrar o recibir la información en internet.
+Paso 2: Revisar la fuente original para evaluar su prestigio, autoría y trayectoria.
+Paso 3: Confirmar la noticia buscando el mismo hecho en otros medios de comunicación confiables.
+Paso 4: Leer el contenido completo del artículo para asegurarse de que el título no sea engañoso (clickbait).
+Paso 5: Verificar la fecha de publicación para evitar compartir datos antiguos o descontextualizados.
+Paso 6: Analizar si la información cuenta con evidencias, datos estadísticos o citas de expertos que la respalden.
+Paso 7: Compartir la información con la comunidad de manera ética y responsable una vez verificada su veracidad.
+
